@@ -1,0 +1,6 @@
+{
+  "name": "FROSTWATCH",
+  "description": "Winter Vaccine Cold-Chain Monitoring & Decision Support platform for rural cold-chain logistics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
